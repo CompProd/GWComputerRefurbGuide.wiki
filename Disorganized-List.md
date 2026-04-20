@@ -1,0 +1,50 @@
+computer refurb tools
+
+- zorin os 18 core (our primary version of linux, oem install with https://forum.zorin.com/t/installing-zorin-os-in-oem-mode/51394)
+- linux mint
+- mx linux (for when you just need whatever lightweight OS. latest for 64-bit, 23.6 is the last version to support 32-bit and is based on debian 12 with LTS support until 2028)
+- shredos.org
+- virtualbox
+- vmware
+- virtual machine manager
+- proxmox
+- fog project
+- clonezilla
+- memtest86+ memtest.org (not .com)
+- rufus (or balena etcher, but i prefer rufus)
+- imgburn
+- windows 98 quickinstall
+https://archive.org/details/en_windows_xp_professional_sp3_nov_2013_incl_sata_drivers_202111 (windows xp)
+- xp_activate32.exe https://github.com/Alex313031/xp_activate32 (replaces phone activation for windows xp if you want to activate a specific, valid key. It's a reverse engineering of the encryption algorithm so it only works with valid keys, and it activates the same as if it were done over the internet or phone officially, no hacks living on the PC)
+- https://t.co/DbgsfJ1CnX (bob pony unofficial updated windows 7 64-bit iso january 2026)
+- legacyupdate.net
+- sdio https://www.glenn.delahoy.com/snappy-driver-installer-origin/
+- samfwtool https://samfw.com/blog/samfw-frp-tool-1-0-remove-samsung-frp-one-click
+- archive.org
+- vogonsdrivers.com
+- https://www.philscomputerlab.com/
+- freedos
+- opencore legacy patcher (for downloading certain versions of macos)
+- dosdude1 macOS patcher (for downloading certain versions of macos)
+- windows 10/11 media creation tool
+- https://mkey.nintendohomebrew.com/ (DSi/ 3DS / Wii / Wii U / Switch parental controls master key generator.)
+- UDPIH + Wii U Recovery (removing stubborn parental locks)
+- techpowerup.com (cpu/gpu specs)
+- https://everymac.com/ultimate-mac-lookup/
+- duckduckgo.com
+- vuescan
+- cpu-z
+- gpu-z
+- hwinfo
+- filezilla
+- ssh
+- 7zip
+- ebay product research
+- pricecharting.com
+- gsmarena.com
+- displayspecifications.com
+- pinoutguide.com (car stereos)
+- ifixit.com (teardown, other guides)
+- youtube.com (sometimes you just gotta see someone else take it apart)
+- iTunes (wipe/restore iPhones, iPods, iPads)
+- winworldpc.com (old windows ISOs, MSDOS, and other software)
