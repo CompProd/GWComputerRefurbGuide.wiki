@@ -36,3 +36,5 @@ here's a disorganized, non-exhaustive list of various tools/supplies needed
 - known working power adapters / chargers / av cables (consoles, computers, electronics)
 - 2 inch wide masking tape on a tape gun (taping power cables to desktops, laptops, or whatever so they don't get lost between listing and shipping)
 - lots of spare cables/cords. common 4 AC cords are big like a desktop, 3-pin clover/mickey mouse like laptop chargers, 2-pin unpolarized figure-8, 2-pin polarized figure-8 with a flat side. common misc. electronics power adapters are 5V, 9V, 12V, 19V, 24V. Large/small tip HP/Dell laptop chargers. Lenovo "duck bill" rectangle, large/small round chargers. samsung, asus, lg, toshiba, acer, sony, etc. laptop chargers. Microsoft surface (new and old style). Various Apple magsafe. USB-C laptop chargers. These need to be wrapped up and sorted so they're ready for use (not tangled and disorganized). We typically detach and keep the AC power cord part separate.
+- cd/dvd burner
+- mac mini or macbook running at least el capitan for making mac os installers
