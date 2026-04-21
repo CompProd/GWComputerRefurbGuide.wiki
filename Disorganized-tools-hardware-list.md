@@ -25,6 +25,8 @@ here's a disorganized, non-exhaustive list of various tools/supplies needed
 - usb IDE adapter
 - variable/universal power adapter with various tips (something like this https://www.amazon.com/Universal-Adjustable-Variable-100V-240V-Converter/dp/B0DWWZBYVK/ref=sr_1_4?crid=256URPPHX23VW )
 - alligator clips (for connecting 12V to car stereos or miscellaneous)
+- multimeter (testing voltages, batteries, etc)
+- psu tester (there's the cheap jumper kind so you can test with a multimeter, or the kind that'll test the voltages for you)
 - multi usb device charger(s) (or a powerstrip and lots of charging blocks)
 - surge protectors and power strips
 - ethernet switches
