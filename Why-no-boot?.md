@@ -42,6 +42,7 @@ If you have an unknown or suspect system, you can try swapping in known good par
 - Corrosion, short circuits, bent pins, cracks?
 
 ## Video
+- Is the monitor on and on the correct input?
 - Yep, does it work? We keep some of the single slot "display adapter" graphics cards that don't take external power for testing.
 - Try reseating it.
 - Integrated vs dedicated graphics? Usually you plug the video cable into the GPU if there is one.
