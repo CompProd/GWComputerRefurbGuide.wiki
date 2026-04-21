@@ -1,0 +1,36 @@
+some of these tools will be accumulated from donations/gaylords
+here's a disorganized, non-exhaustive list of various tools/supplies needed
+
+- Precision screwdriver set(s) (we have a few random partial set and then one inexpensive set that we bought on amazon that looks like this gray one https://www.amazon.com/Computer-Repair-Magnetic-Screwdriver-Precision/dp/B0822FS7Z6/ref=sr_1_25?crid=QRAF1NEBJQMY&th=1 )
+- regular philips and flathead screwdrivers
+- prying tools (plastic/metal spudgers, "guitar pick" style tools)
+- tweezers
+- wrenches, pliers, etc.
+- allen keys (3D printers use metric)
+- Electric air duster (we have a few of these, they've held up over the last couple years https://www.amazon.com/Compressed-air-Duster-110000RPM-Rechargeable/dp/B0BMG7P86R/ref=sr_1_3?crid=1LBBCX9CUFBL1&th=1 )
+- rags
+- all purpose cleaner (like simplegreen, mean green, or whatever. something stronger than glass cleaner)
+- glass cleaner (good for monitors and clear side panels)
+- isopropyl alcohol 71% (used on circuit boards, electrical contacts, game cartridges, adhesive residue)
+- white distilled vinegar (for alkaline battery corrosion)
+- cotton swabs (typically used with alcohol and vinegar)
+- cheap toothbrushes (getting into crevices)
+- zip ties
+- reusable cable ties
+- goo gone (used rarely for stubborn adhesive or other residue)
+- keyboards/mice for testing (in addition to some random plain usb keyboards/mice, we have a few Logitech wireless USB mini keyboard/trackpad combos)
+- usb flash/hard drives (used for installers and stuff. the hard drives we have ventoy installed with some spare space for various utilities like SDIO)
+- we have a mini pc set up to cycle a collection of desktop backgrounds for testing monitors/tvs
+- usb floppy drive
+- usb IDE adapter
+- variable/universal power adapter with various tips (something like this https://www.amazon.com/Universal-Adjustable-Variable-100V-240V-Converter/dp/B0DWWZBYVK/ref=sr_1_4?crid=256URPPHX23VW )
+- alligator clips (for connecting 12V to car stereos or miscellaneous)
+- multi usb device charger(s) (or a powerstrip and lots of charging blocks)
+- surge protectors and power strips
+- ethernet switches
+- video adapters
+- testing monitors/tvs
+- known working controllers (often low value third party for testing game consoles)
+- known working power adapters / chargers / av cables (consoles, computers, electronics)
+- 2 inch wide masking tape on a tape gun (taping power cables to desktops, laptops, or whatever so they don't get lost between listing and shipping)
+- lots of spare cables/cords. common 4 AC cords are big like a desktop, 3-pin clover/mickey mouse like laptop chargers, 2-pin unpolarized figure-8, 2-pin polarized figure-8 with a flat side. common misc. electronics power adapters are 5V, 9V, 12V, 19V, 24V. Large/small tip HP/Dell laptop chargers. Lenovo "duck bill" rectangle, large/small round chargers. samsung, asus, lg, toshiba, acer, sony, etc. laptop chargers. Microsoft surface (new and old style). Various Apple magsafe. USB-C laptop chargers. These need to be wrapped up and sorted so they're ready for use (not tangled and disorganized). We typically detach and keep the AC power cord part separate.
