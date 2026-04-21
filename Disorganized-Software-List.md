@@ -1,50 +1,54 @@
 computer refurb tools
+disorganized, non-exhaustive software list
 
 - zorin os 18 core (our primary version of linux, oem install with https://forum.zorin.com/t/installing-zorin-os-in-oem-mode/51394)
 - linux mint
 - mx linux (for when you just need whatever lightweight OS. latest for 64-bit, 23.6 is the last version to support 32-bit and is based on debian 12 with LTS support until 2028)
-- shredos.org
+- shredos.org (wiping hard drives)
+- bleach bit (wiping free space on drives when you've already installed an os)
 - virtualbox
 - vmware
 - virtual machine manager
-- proxmox
-- fog project
-- clonezilla
+- proxmox (linux virtual machine server)
+- fog project (network booting/cloning)
+- clonezilla (cloning with usb hard drives)
 - memtest86+ memtest.org (not .com)
 - rufus (or balena etcher, but i prefer rufus)
 - imgburn
 - windows 98 quickinstall
 https://archive.org/details/en_windows_xp_professional_sp3_nov_2013_incl_sata_drivers_202111 (windows xp)
 - xp_activate32.exe https://github.com/Alex313031/xp_activate32 (replaces phone activation for windows xp if you want to activate a specific, valid key. It's a reverse engineering of the encryption algorithm so it only works with valid keys, and it activates the same as if it were done over the internet or phone officially, no hacks living on the PC)
+- https://archive.org/details/directx9-dec2006-redist (updateddirectx 9 for windows xp)
 - https://t.co/DbgsfJ1CnX (bob pony unofficial updated windows 7 64-bit iso january 2026)
-- legacyupdate.net
-- sdio https://www.glenn.delahoy.com/snappy-driver-installer-origin/
-- samfwtool https://samfw.com/blog/samfw-frp-tool-1-0-remove-samsung-frp-one-click
+- legacyupdate.net (windows xp, vista, 7 updater)
+- sdio https://www.glenn.delahoy.com/snappy-driver-installer-origin/ (drivers for windows xp and up, mostly don't use for 10/11)
+- samfwtool https://samfw.com/blog/samfw-frp-tool-1-0-remove-samsung-frp-one-click (mostly for clearing factory reset protection on samsung phones. don't spend too much time on each device, it's a numbers game to find the few that'll work)
 - archive.org
-- vogonsdrivers.com
-- https://www.philscomputerlab.com/
+- vogonsdrivers.com (dos/win9x/xp drivers)
+- https://www.philscomputerlab.com/ (dos/win9x tools/drivers)
 - freedos
-- opencore legacy patcher (for downloading certain versions of macos)
-- dosdude1 macOS patcher (for downloading certain versions of macos)
+- opencore legacy patcher (for downloading certain versions of macos, we don't use the patching functionality)
+- dosdude1 macOS patcher (for downloading certain versions of macos, we don't use the patching functionality)
 - windows 10/11 media creation tool
 - https://mkey.nintendohomebrew.com/ (DSi/ 3DS / Wii / Wii U / Switch parental controls master key generator.)
 - UDPIH + Wii U Recovery (removing stubborn parental locks)
 - techpowerup.com (cpu/gpu specs)
 - https://everymac.com/ultimate-mac-lookup/
-- duckduckgo.com
-- vuescan
+- duckduckgo.com (search engine)
+- vuescan (scanner tester with tons of built in drivers)
 - cpu-z
 - gpu-z
-- hwinfo
-- filezilla
+- hwinfo (hardware specs, usually used on windows 9x to 7, but it can work on 10/11)
+- filezilla (ftp, file transfer)
 - ssh
 - 7zip
 - ebay product research
 - pricecharting.com
-- gsmarena.com
+- gsmarena.com (phone specs)
 - displayspecifications.com
 - pinoutguide.com (car stereos)
 - ifixit.com (teardown, other guides)
 - youtube.com (sometimes you just gotta see someone else take it apart)
 - iTunes (wipe/restore iPhones, iPods, iPads)
 - winworldpc.com (old windows ISOs, MSDOS, and other software)
+- furmark (gpu stress test)
