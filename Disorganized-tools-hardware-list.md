@@ -18,7 +18,7 @@ here's a disorganized, non-exhaustive list of various tools/supplies needed
 - zip ties
 - reusable cable ties
 - goo gone (used rarely for stubborn adhesive or other residue)
-- keyboards/mice for testing (in addition to some random plain usb keyboards/mice, we have a few Logitech wireless USB mini keyboard/trackpad combos)
+- keyboards/mice for testing (in addition to some random plain usb keyboards/mice, we have a few Logitech wireless USB mini keyboard/trackpad combos. also ps/2 keyboard & mouse for 90s and late 80s pcs)
 - usb flash/hard drives (used for installers and stuff. the hard drives we have ventoy installed with some spare space for various utilities like SDIO)
 - we have a mini pc set up to cycle a collection of desktop backgrounds for testing monitors/tvs
 - usb floppy drive
