@@ -16,6 +16,7 @@ If you have an unknown or suspect system, you can try swapping in known good par
 - Is the PSU connected properly to the 20/24-pin motherboard connector? The 4/8-pin CPU connector? The GPU? (if needed).
 - Is the power switch working and connected to the motherboard?
 - Does the PSU have good 5V and 12V rails?
+- Does the PSU have sufficient wattage? Check the power requirements for the CPU and GPU.
 
 ## CPU
 - Does the CPU work?
@@ -32,7 +33,8 @@ If you have an unknown or suspect system, you can try swapping in known good par
 - Try reseating them.
 - Some chipsets (like Intel X99) do some sort of "memory training" calibration when it detects a change in RAM. You may need to wait a few minutes.
 - Correct speed? Check both the CPU and the motherboard chipset.
-- Server vs desktop RAM. Some generations of server RAM won't work in desktops (like DDR4)
+- Server vs desktop RAM. Some generations of server RAM (ECC) won't work in desktops and vice versa.
+- Correct type? In particular, DDR3 comes in regular and low voltage DDR3L in both desktop and laptop sizes. Some boards will work with both, and others won't. Some office PCs or All-in-Ones will have "DDR3L Only" printed on the motherboard.
 - Damaged, dusty, corroded slots? You can try cleaning them, or maybe the CPU/motherboard isn't working.
 
 ## Motherboard
