@@ -52,3 +52,4 @@ https://archive.org/details/en_windows_xp_professional_sp3_nov_2013_incl_sata_dr
 - iTunes (wipe/restore iPhones, iPods, iPads)
 - winworldpc.com (old windows ISOs, MSDOS, and other software)
 - furmark (gpu stress test)
+- 3d printer software (cura slicer, orca slicer, prusa slicer, bambu studio) (I'm partial to orca slicer but cura is a popular choice)
