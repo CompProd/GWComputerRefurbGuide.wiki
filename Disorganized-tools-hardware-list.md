@@ -7,6 +7,7 @@ here's a disorganized, non-exhaustive list of various tools/supplies needed
 - tweezers
 - wrenches, pliers, etc.
 - allen keys (3D printers use metric)
+- SIM tray eject tool
 - Electric air duster (we have a few of these, they've held up over the last couple years https://www.amazon.com/Compressed-air-Duster-110000RPM-Rechargeable/dp/B0BMG7P86R/ref=sr_1_3?crid=1LBBCX9CUFBL1&th=1 )
 - rags
 - all purpose cleaner (like simplegreen, mean green, or whatever. something stronger than glass cleaner)
