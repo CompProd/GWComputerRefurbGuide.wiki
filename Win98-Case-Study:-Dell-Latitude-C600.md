@@ -39,6 +39,8 @@ Hit enter to use the whole disk. Then it gives an option of 'primary' or 'extend
 [[https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_153644628.jpg|Our new partition]]
 Use the left/right arrow keys to select 'Write' to commit the changes. "The partition table has been altered." shows up near the bottom. Now select 'Quit' then 'Back' to return to the main menu. It will have a pop up first reminding you to format the partition in the install step.
 
+## Installation
+
 [[https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_153659994.jpg|Main Menu again]]
 Now select 'Install'. Then select the drive we just partitioned from the list.
 
