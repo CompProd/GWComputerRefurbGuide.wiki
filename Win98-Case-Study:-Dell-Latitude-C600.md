@@ -13,7 +13,9 @@ Sometimes you can find original restore CDs on archive.org but most of the time 
 [https://github.com/oerg866/win98-quickinstall/releases](https://github.com/oerg866/win98-quickinstall/releases)
 I used the latest "stock" image of Windows 98 se "win98qi_v1.0.1a_stock.iso" burned to a high quality Sony CD-R on the slowest speed my modern computer could manage for the highest signal to noise ratio (10X speed). Burned discs are always weaker than commercially pressed discs. Sometimes the older optical drives have weakening lasers even if they aren't broken. Luckily, this one worked to boot. You may need to mess with the BIOS settings to boot the CD before the hard drive or sometimes they have a key to press for the boot menu.
 
-## Partitioning the HDD
+
+
+# Partitioning the HDD
 
 [[https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_153525034.jpg|Press ENTER to start QuickInstall]]
 Press ENTER to start QuickInstall
@@ -39,7 +41,9 @@ Hit enter to use the whole disk. Then it gives an option of 'primary' or 'extend
 [[https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_153644628.jpg|Our new partition]]
 Use the left/right arrow keys to select 'Write' to commit the changes. "The partition table has been altered." shows up near the bottom. Now select 'Quit' then 'Back' to return to the main menu. It will have a pop up first reminding you to format the partition in the install step.
 
-## Installation
+
+
+# Installation
 
 [[https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_153659994.jpg|Main Menu again]]
 Now select 'Install'. Then select the drive we just partitioned from the list.
@@ -52,5 +56,31 @@ Now we select all the options we want. Up/down to select an option, left/right t
 [[https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_154205199.jpg|Reboot ]]
 Now select 'Reboot'. Windows 98 will need to have several rounds of rebooting and detecting drivers before you get to the desktop.
 
+'Windows 98 is now initializing its driver database...'
+
+[[https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_154247439.jpg|PC Card (PCMCIA) wizard]]
+For a laptop, you'll probably see the PC Card (PCMCIA) wizard. That's the old old laptop expansion card slot thing. Select 'No' and 'Next' a couple times to close it.
+
+[[https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_154258405.jpg|Finish PC Card Wizard]]
+Click 'Finish'
+
+[[https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_154402857.jpg|Non Plug and Play hardware]]
+If you selected not to skip non PnP hardware detection, this'll pop up. Just wait until it finishes and reboots.
+
+[[https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_154509368.jpg|New Hardware Found]]
+Now it's at the main hardware detection stage.
+
+[[https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_154513898.jpg|Version Conflict]]
+Usually there's a couple drivers that pop up this 'Version Conflict' menu. I always just hit enter to continue.
+
+
+
+# Boot to Desktop. Install drivers.
+
+[[https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_155051980.jpg|Desktop. My Computer>Properties]]
+Right click 'My Computer', then click on the 'Device Manager' tab.
+
+[[https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_155110543.jpg|Device Manager]]
+We're missing audio drivers. It may seem like we have graphics drivers, but it's using the old equivalent to the generic 'Microsoft Basic Display Adapter'. It's stuck in 640x480 16-color mode like an original IBM VGA card from the late 80's.
 
 UNDER CONSTRUCTION
