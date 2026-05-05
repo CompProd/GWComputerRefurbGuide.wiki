@@ -99,6 +99,27 @@ It found a driver 'VBE Miniport - Standard PCI Graphics Adapter (VGA)'. This is 
 VBE stands for VESA BIOS Extensions and it's a 90s standard that allowed a generic way for software to use higher resolutions and colors on different video cards. This was instead of every piece of DOS software needing a million different versions of the video handling code to work on all the popular video cards.
 
 [[https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_155404602.jpg|Do you want to restart your computer now?]]
+I selected 'No' to restarting the computer to try for the sound driver.
+
+[[https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_155418083.jpg|Missing driver]]
+This time, since there's no driver, there's a 'Reinstall Driver' button in the 'General' tab of device properties.
+
+[[https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_155437948.jpg|unable to locate a driver]]
+Just like before, I had it search for a driver in 'C:\driver.ex\'. Unfortunately it didn't find one.
+
+
+
+#Restarting & HWiNFO
+
+[[https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_155617269.jpg|256 Colors]]
+I restarted Windows. After it booted to the desktop, I right clicked the desktop and clicked 'Properties', then the 'Settings' tab to change the resolution. This time it booted into 256-color mode instead of 16-color, but it's still at 640x480. I selected 'True Color (24 bit)' and the highest resolution.
+
+[[https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_155630863.jpg|Changing color settings]]
+I wasn't running any programs so I selected 'Apply the new color settings without restarting?' and clicked 'OK'. A dialog box popped up warning me it would resize the desktop and that if it wasn't working, to just wait 15 seconds. I clicked 'OK'.
+
+[[https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_155643189.jpg|Not quite enough pixels]]
+It resized the desktop to 1280x1024, but it still didn't fill the screen since we're not using the correct drivers. By the way, we see here that alot of these older laptops don't scale lower resolutions to fill the whole screen. I clicked 'Yes' to keep the new screen mode.
+
 
 
 UNDER CONSTRUCTION
