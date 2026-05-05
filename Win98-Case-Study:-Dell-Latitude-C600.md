@@ -81,6 +81,23 @@ Usually there's a couple drivers that pop up this 'Version Conflict' menu. I alw
 Right click 'My Computer', then click on the 'Device Manager' tab.
 
 [[https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_155110543.jpg|Device Manager]]
-We're missing audio drivers. It may seem like we have graphics drivers, but it's using the old equivalent to the generic 'Microsoft Basic Display Adapter'. It's stuck in 640x480 16-color mode like an original IBM VGA card from the late 80's.
+We're missing audio drivers. It may seem like we have graphics drivers, but it's using the old equivalent to the generic 'Microsoft Basic Display Adapter'. It's stuck in 640x480 16-color mode like an original IBM VGA card from the late 80's. Right click on 'Standard PCI Graphics Adapter (VGA)' and click 'Properties'. Click the 'Driver' tab.
+
+[[https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_155130262.jpg|Standard PCI Graphics Adapter (VGA) Properties]]
+Click 'Update Driver...' to get the 'Update Device Driver Wizard'. Click 'Next'. Leave 'Search for a better driver...' selected and click 'Next'.
+
+[[https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_155158803.jpg|Update Device Driver Wizard]]
+Check 'Specify a location' and click 'Browse'. It'll take awhile, especially if you don't change it from 'A:\' to 'C:\'. If you left is as 'A:\' (floppy drive) it'll usually throw an error. Just click 'Cancel' to bring up the 'Browse for Folder' dialog.
+
+[[https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_155342825.jpg|Browse for Folder]]
+All of the standard drivers that QuickInstall always copies are in 'C:\Driver\'. Any connected/installed devices that use these drivers should already be set up, but if you add a new device (commonly USB) the drivers may be in there.
+If you told QuickInstall to copy the extra drivers, they're in 'C:\driver.ex\' which is what I tried. If QuickInstall didn't copy them over, they're on the QuickInstall CD 'D:\driver.ex'.
+
+[[https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_155351285.jpg|VBE Miniport - Standard PCI Graphics Adapter (VGA)]]
+It found a driver 'VBE Miniport - Standard PCI Graphics Adapter (VGA)'. This is actually the wrong driver but it did let the laptop use higher resolutions and colors. (Stay tuned, I found it manually later.)
+VBE stands for VESA BIOS Extensions and it's a 90s standard that allowed a generic way for software to use higher resolutions and colors on different video cards. This was instead of every piece of DOS software needing a million different versions of the video handling code to work on all the popular video cards.
+
+[[https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_155404602.jpg|Do you want to restart your computer now?]]
+
 
 UNDER CONSTRUCTION
