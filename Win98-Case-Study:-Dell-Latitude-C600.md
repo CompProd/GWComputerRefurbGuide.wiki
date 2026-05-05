@@ -109,7 +109,7 @@ Just like before, I had it search for a driver in 'C:\driver.ex\'. Unfortunately
 
 
 
-#Restarting & HWiNFO
+# Restarting & HWiNFO
 
 [[https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_155617269.jpg|256 Colors]]
 I restarted Windows. After it booted to the desktop, I right clicked the desktop and clicked 'Properties', then the 'Settings' tab to change the resolution. This time it booted into 256-color mode instead of 16-color, but it's still at 640x480. I selected 'True Color (24 bit)' and the highest resolution.
