@@ -120,6 +120,15 @@ I wasn't running any programs so I selected 'Apply the new color settings withou
 [[https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_155643189.jpg|Not quite enough pixels]]
 It resized the desktop to 1280x1024, but it still didn't fill the screen since we're not using the correct drivers. By the way, we see here that alot of these older laptops don't scale lower resolutions to fill the whole screen. I clicked 'Yes' to keep the new screen mode.
 
+[[https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_155742420.jpg|extras\Tools]]
+I opened up 'My Computer' and navigated to 'c:\extras\Tools\' where HWiNFO32.exe is. If you didn't copy over the extras during installation, it's on the QuickInstall CD. However, this program will crash if you try to run it directly from the CD, so copy it to the hard drive. Watch out, because if you drag and drop a single exe file to the desktop in Windows 9x, it'll just make a shortcut to it. So if you need to, you'll need to copy and paste with CTRL+C then CTRL+V.
+So I double clicked on HWiNFO32.exe. Then a dialog box popped up and I clicked 'Start', leaving the drop down menu below set to 'Full mode'.
+
+[[https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_160036330.jpg|HWiNFO 32]]
+This tool usually has information about graphics and sound hardware, even if Device Manager only says 'Unknown Device'. Here we see that we have ATI Rage M3 Mobility with 8MB of VRAM. I like to double check the specs of the graphics chip/card when running Windows 98 because HWiNFO isn't quite as solid as on NT-based versions like 2000/XP and later. Techpowerup.com confirms the VRAM. [https://www.techpowerup.com/gpu-specs/rage-mobility-m3.c2178](https://www.techpowerup.com/gpu-specs/rage-mobility-m3.c2178)
+Quick history lesson, AMD bought ATI in the mid-to-late 2000s.
+
+
 
 
 UNDER CONSTRUCTION
