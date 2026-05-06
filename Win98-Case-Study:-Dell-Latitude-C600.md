@@ -96,6 +96,7 @@ If you told QuickInstall to copy the extra drivers, they're in 'C:\driver.ex\' w
 
 [[https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_155351285.jpg|VBE Miniport - Standard PCI Graphics Adapter (VGA)]]
 It found a driver 'VBE Miniport - Standard PCI Graphics Adapter (VGA)'. This is actually the wrong driver but it did let the laptop use higher resolutions and colors. (Stay tuned, I found it manually later.)
+
 VBE stands for VESA BIOS Extensions and it's a 90s standard that allowed a generic way for software to use higher resolutions and colors on different video cards. This was instead of every piece of DOS software needing a million different versions of the video handling code to work on all the popular video cards.
 
 [[https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_155404602.jpg|Do you want to restart your computer now?]]
@@ -122,6 +123,7 @@ It resized the desktop to 1280x1024, but it still didn't fill the screen since w
 
 [[https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_155742420.jpg|extras\Tools]]
 I opened up 'My Computer' and navigated to 'c:\extras\Tools\' where HWiNFO32.exe is. If you didn't copy over the extras during installation, it's on the QuickInstall CD. However, this program will crash if you try to run it directly from the CD, so copy it to the hard drive. Watch out, because if you drag and drop a single exe file to the desktop in Windows 9x, it'll just make a shortcut to it. So if you need to, you'll need to copy and paste with CTRL+C then CTRL+V.
+
 So I double clicked on HWiNFO32.exe. Then a dialog box popped up and I clicked 'Start', leaving the drop down menu below set to 'Full mode'.
 
 [[https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_160036330.jpg|HWiNFO 32]]
