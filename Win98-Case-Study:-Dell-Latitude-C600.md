@@ -1,7 +1,7 @@
 UNDER CONSTRUCTION
 
 
-So here we have a laptop from just before Windows XP. It has a Intel Pentium III which I usually pair with Windows 98 even though this particular one is meant to be a Windows 2000 business laptop.
+So here we have a laptop from just before Windows XP. It has a Intel Pentium III which I usually pair with Windows 98 SE even though this particular one is meant to be a Windows 2000 business laptop. Also, technically, Windows 98 SE (Second Edition) is a different version to the original Windows 98 (sometimes called FE or First Edition).
 
 [[https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_182024111.jpg|Thumbnail]]
 Sold on shopgoodwill for $77 April 29, 2026. [https://shopgoodwill.com/item/262303838](https://shopgoodwill.com/item/262303838)
@@ -130,6 +130,13 @@ So I double clicked on HWiNFO32.exe. Then a dialog box popped up and I clicked '
 This tool usually has information about graphics and sound hardware, even if Device Manager only says 'Unknown Device'. Here we see that we have ATI Rage M3 Mobility with 8MB of VRAM. I like to double check the specs of the graphics chip/card when running Windows 98 because HWiNFO isn't quite as solid as when it's run on NT-based versions like 2000/XP and later. Techpowerup.com confirms the VRAM. [https://www.techpowerup.com/gpu-specs/rage-mobility-m3.c2178](https://www.techpowerup.com/gpu-specs/rage-mobility-m3.c2178)
 
 Quick history lesson, AMD bought ATI in the mid-to-late 2000s.
+
+[[https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_160115952.jpg|Checking the sound card]]
+HWiNFO lists the sound card/chip as 'ESS Technology ES1983S Maestro-3i PCI Audio Accelerator'. I checked [vogonsdrivers.com](https://vogonsdrivers.com/) for graphics and sound drivers. They didn't have the exact ones. I did try one of the ATI Rage drivers but it didn't work. These early mobile graphics chips sometimes have hyper specific drivers. 
+
+If HWiNFO doesn't recognize certain devices or they don't even show up in Device Manager, you may need to install chipset drivers. Most of the chipset drivers you'll need are available in the extras folder from QuickInstall or if you copied the extras folder 'C:\extras\Drivers'. Additionally, the general NVIDIA GeForce graphics driver is available there as 'C:\extras\Drivers\NVIDIA\45.23_forceware_win9x_english.exe'. It usually works for all desktop NVIDIA GPUs, but not always the mobile chips. The later 81.98 is also there, but the 45.23 version is generally preferred for Windows 9x.
+
+If you can't find certain drivers, you can still sell it as-is, noting which drivers are missing. Graphics and sound are the important ones because these retro versions of Windows are usually used for games. I often don't bother with the modem driver, especially for Windows 98.
 
 
 
