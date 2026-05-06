@@ -126,6 +126,7 @@ So I double clicked on HWiNFO32.exe. Then a dialog box popped up and I clicked '
 
 [[https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_160036330.jpg|HWiNFO 32]]
 This tool usually has information about graphics and sound hardware, even if Device Manager only says 'Unknown Device'. Here we see that we have ATI Rage M3 Mobility with 8MB of VRAM. I like to double check the specs of the graphics chip/card when running Windows 98 because HWiNFO isn't quite as solid as when it's run on NT-based versions like 2000/XP and later. Techpowerup.com confirms the VRAM. [https://www.techpowerup.com/gpu-specs/rage-mobility-m3.c2178](https://www.techpowerup.com/gpu-specs/rage-mobility-m3.c2178)
+
 Quick history lesson, AMD bought ATI in the mid-to-late 2000s.
 
 
