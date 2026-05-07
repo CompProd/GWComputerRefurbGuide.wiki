@@ -136,9 +136,23 @@ HWiNFO lists the sound card/chip as 'ESS Technology ES1983S Maestro-3i PCI Audio
 
 If HWiNFO doesn't recognize certain devices or they don't even show up in Device Manager, you may need to install chipset drivers. Most of the chipset drivers you'll need are available in the extras folder from QuickInstall or if you copied the extras folder 'C:\extras\Drivers'. Additionally, the general NVIDIA GeForce graphics driver is available there as 'C:\extras\Drivers\NVIDIA\45.23_forceware_win9x_english.exe'. It usually works for all desktop NVIDIA GPUs, but not always the mobile chips. The later 81.98 is also there, but the 45.23 version is generally preferred for Windows 9x.
 
-If you can't find certain drivers, you can still sell it as-is, noting which drivers are missing. Graphics and sound are the important ones because these retro versions of Windows are usually used for games. I often don't bother with the modem driver, especially for Windows 98.
+If you can't find certain drivers, you can still sell it as-is, noting which drivers are missing. Graphics and sound are the important ones because these retro versions of Windows are usually used for games. I often don't bother with the modem driver, especially for Windows 98. Most people buying these really old one probably have more knowledge about retro PCs than we do.
 
+# Manually finding drivers
 
+[[https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_160459437.jpg|duckduckgo.com ati rage m3 mobility driver]]
+[[https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_160532783.jpg|duckduckgo.com ess es1983s maestro-3i pci driver]]
+Searching online often turns up results from dell (might work on other brands, too). You may need to specify 'Windows 98' in the search sometimes. Just clicking the top links in this case would probably have worked. However, there was another option in this case.
+
+[[https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_160624057.jpg|Dell Latitude C600 support page]]
+Unlike HP, which took basically all of their "unsupported" help pages down, Dell still has most of them. I clicked 'Drivers & Downloads' on the left.
+
+[[https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_160637299.jpg|Choose your Operating System]]
+The default OS selected was Windows XP which would've given the wrong drivers. Windows 2000 and XP are both based on variants of the NT 5 kernel whereas Windows Me/9x aren't based on NT at all. Some old drivers package both kinds together but these ones didn't.
+
+[[https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_160700663.jpg|We found the drivers!]]
+[[https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_160706143.jpg|Download Selected]]
+I selected just the two missing drivers. Many of these drivers are for different variants of the same model and won't even apply. If the drivers QuickInstall include work fine, there's no need to mess with it. Clicking 'Download Selected' triggered 2 separate downloads, so that's another reason not to select more than you need.
 
 
 UNDER CONSTRUCTION
