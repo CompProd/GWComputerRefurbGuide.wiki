@@ -154,5 +154,9 @@ The default OS selected was Windows XP which would've given the wrong drivers. W
 [[https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_160706143.jpg|Download Selected]]
 I selected just the two missing drivers. Many of these drivers are for different variants of the same model and won't even apply. If the drivers QuickInstall include work fine, there's no need to mess with it. Clicking 'Download Selected' triggered 2 separate downloads, so that's another reason not to select more than you need.
 
+[[https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_160839976.jpg|USB drive in Windows 9x]]
+[[https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_160857006.jpg|Copy to desktop.]]
+[[https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_160929694.jpg|Eject]]
+I put them on a flash drive (Formatted as FAT32 with MBR partition table. Windows 9x needs patches to read NTFS or GPT). I copied them to the desktop. Again, watch out, because if you drag and drop a single exe file to the desktop in Windows 9x, it'll just make a shortcut to it. So if you need to, you'll need to copy and paste with CTRL+C then CTRL+V. If it's old enough to be putting Windows 98, it probably only has USB 1.1 (or even sometimes 1.0) if it has USB at all.
 
 UNDER CONSTRUCTION
