@@ -159,4 +159,10 @@ I selected just the two missing drivers. Many of these drivers are for different
 [[https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_160929694.jpg|Eject]]
 I put them on a flash drive (Formatted as FAT32 with MBR partition table. Windows 9x needs patches to read NTFS or GPT). I copied them to the desktop. Again, watch out, because if you drag and drop a single exe file to the desktop in Windows 9x, it'll just make a shortcut to it. So if you need to, you'll need to copy and paste with CTRL+C then CTRL+V. If it's old enough to be putting Windows 98, it probably only has USB 1.1 (or even sometimes 1.0) if it has USB at all.
 
+[[https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_161009320.jpg|WinZip Self-Extractor]]
+[[https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_161028610.jpg|96 files(s) unzipped successfully]]
+[[https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_161042399.jpg|SETUP.HTML]]
+I double clicked the first one, which turned out to be the audio drivers. Dell usually uses these WinZip Self-Extractor packages. I click 'OK' then 'Unzip'. After clicking 'OK' after it unzipped the files, it automatically opened an HTML page in Internet Explorer. Depending on the driver, you may need to open something manually. I clicked the 'Install Now' button on the page and like it instructed, selected 'Run this program from its current location' before clicking 'OK'.
+
+
 UNDER CONSTRUCTION
