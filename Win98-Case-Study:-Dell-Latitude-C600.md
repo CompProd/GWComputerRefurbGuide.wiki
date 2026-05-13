@@ -178,4 +178,15 @@ Much the same for Dell's ATI graphics driver, except that this one complained ab
 [[https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_161315854.jpg|Setup Complete]]
 This time, I let it restart.
 
+[[https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_161357210.jpg|New Hardware Found]]
+[[https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_161407222.jpg|Insert Disk]]
+[[https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_165102046.jpg|Copying Files...]]
+It complained about some file it couldn't find for the sound driver, but it was already giving me sound. I clicked 'Skip File' however many times and it completed.
+
+[[https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_165404290.jpg|1400 by 1050 pixels]]
+[[https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_165432420.jpg|Device Manager]]
+Once Windows got back to the desktop, I found that we're running at the incredibly strange but high resolution 1400x1050. I guess that's the 4:3 version of 1680x1050.
+
+# Checking Direct3D
+
 UNDER CONSTRUCTION
