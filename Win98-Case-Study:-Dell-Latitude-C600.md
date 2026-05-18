@@ -189,4 +189,18 @@ Once Windows got back to the desktop, I found that we're running at the incredib
 
 # Checking Direct3D
 
+[[https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_165506900.jpg|Start>Run...]]
+[[https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_165515996.jpg|dxdiag]]
+Click on Start>Run. Run 'dxdiag'
+
+[[https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_165534784.jpg|DirectX Diagnostic Tool]]
+[[https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_165547621.jpg|Display 1]]
+We see that the drivers didn't install Direct3D support.
+
+[[https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_165620115.jpg|Trying DirectX 9]]
+[[https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_170242907.jpg|It doesn't like it.]]
+I tried installing DirectX 9 which was included in the extras. I'm skipping over all the steps because in the end it caused programs to crash. The preferred version of DirectX for Windows 98 is 8.1, which is what the QuickInstall have preinstalled on their '98SE Micro' iso image. I ended up downloading DirectX 8.1 from [https://www.majorgeeks.com/files/details/directx_legacy.html](https://www.majorgeeks.com/files/details/directx_legacy.html)
+
+Anyways, I got to reinstall Windows 98 and do all of that again. Truly, the Windows 9x experience.
+
 UNDER CONSTRUCTION
