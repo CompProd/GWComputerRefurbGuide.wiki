@@ -1,6 +1,3 @@
-UNDER CONSTRUCTION
-
-
 So here we have a laptop from just before Windows XP. It has a Intel Pentium III which I usually pair with Windows 98 SE even though this particular one is meant to be a Windows 2000 business laptop. Also, technically, Windows 98 SE (Second Edition) is a different version to the original Windows 98 (sometimes called FE or First Edition).
 
 [[https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_182024111.jpg|Thumbnail]]
@@ -195,7 +192,7 @@ Click on Start>Run. Run 'dxdiag'
 
 [[https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_165534784.jpg|DirectX Diagnostic Tool]]
 [[https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_165547621.jpg|Display 1]]
-We see that the drivers didn't install Direct3D support.
+We see that the drivers didn't install Direct3D support. Not that some of the lat 90s laptop have graphics chips without any 3D acceleration. This one does, though. 
 
 [[https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_165620115.jpg|Trying DirectX 9]]
 [[https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_170242907.jpg|It doesn't like it.]]
@@ -203,4 +200,18 @@ I tried installing DirectX 9 which was included in the extras. I'm skipping over
 
 Anyways, I got to reinstall Windows 98 and do all of that again. Truly, the Windows 9x experience.
 
-UNDER CONSTRUCTION
+[[https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_173714995.jpg|directx81.exe WinZip Self-Extractor]]
+[[https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_173749442.jpg|DXSetup.exe]]
+This time it didn't automatically open anything. I could've just made a folder on the desktop and deleted it later since it extracted to temp by default.
+
+[[https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_173756925.jpg|License agreement]]
+[[https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_173801686.jpg|Click Install]]
+[[https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_173839962.jpg|setup needs to restart your machine]]
+Did the install. Clicked 'OK' to restart.
+
+[[https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_174014288.jpg|dxdiag]]
+[[https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_174026027.jpg|Spinning cube]]
+This time dxdiag shows DirectX 8.1 and the cube test uses the Direct3D 8 logo instead.
+
+[[https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_174349431.jpg|HWiNFO and everything's finished.]]
+And now HWiNFO opens without crashing. I like to arrange a screen like this on these retro PCs to show off the specs. Note that unlike today, (anything running Windows 9x and earlier) the sound card/chip matters, mostly for DOS software compatibility.
