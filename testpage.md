@@ -1,7 +1,7 @@
 sdlfkjsdfl
 <p float="left">
-<img alt="PXL_20260424_165506900" src="https://github.com/user-attachments/assets/b46fc767-e60a-41d0-8b60-6033879f0cfa" width="800"/>
-<img alt="PXL_20260424_165506900" src="https://github.com/user-attachments/assets/b46fc767-e60a-41d0-8b60-6033879f0cfa" width="800"/>
+<img alt="PXL_20260424_165506900" src="https://github.com/user-attachments/assets/b46fc767-e60a-41d0-8b60-6033879f0cfa" width="400"/>
+<img alt="PXL_20260424_165506900" src="https://github.com/user-attachments/assets/b46fc767-e60a-41d0-8b60-6033879f0cfa" width="400"/>
 </p>
 Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim aeque doleamus animo, cum corpore dolemus, fieri tamen permagna accessio potest, si.
 
