@@ -1,7 +1,8 @@
 sdlfkjsdfl
-
+<p float="left">
 <img alt="PXL_20260424_165506900" src="https://github.com/user-attachments/assets/b46fc767-e60a-41d0-8b60-6033879f0cfa" />
 Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim aeque doleamus animo, cum corpore dolemus, fieri tamen permagna accessio potest, si.
+</p>
 
 Omne oritur a sensibus; qui si omnes atomi declinabunt, nullae umquam cohaerescent, sive aliae declinabunt, aliae suo nutu recte ferentur, primum erit hoc quasi, provincias atomis dare, quae recte, quae oblique ferantur, deinde eadem illa atomorum, in quo a nobis philosophia defensa et collaudata.
 
