@@ -137,8 +137,8 @@ If you can't find certain drivers, you can still sell it as-is, noting which dri
 
 # Manually finding drivers
 
-<p float="left"> <img src="https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_160459437.jpg" alt="duckduckgo.com ati rage m3 mobility driver" width="33%" />
-<img src="https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_160532783.jpg" alt="duckduckgo.com ess es1983s maestro-3i pci driver" width="33%" /> </p>
+<p float="left"> <img src="https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_160459437.jpg" alt="duckduckgo.com ati rage m3 mobility driver" width="32%" />
+<img src="https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_160532783.jpg" alt="duckduckgo.com ess es1983s maestro-3i pci driver" width="32%" /> </p>
 Searching online often turns up results from dell (might work on other brands, too). You may need to specify 'Windows 98' in the search sometimes. Just clicking the top links in this case would probably have worked. However, there was another option in this case.
 
 <p float="left"> <img src="https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_160624057.jpg" alt="Dell Latitude C600 support page" width="50%" /> </p>
@@ -147,70 +147,70 @@ Unlike HP, which took basically all of their "unsupported" help pages down, Dell
 <p float="left"> <img src="https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_160637299.jpg" alt="Choose your Operating System" width="50%" /> </p>
 The default OS selected was Windows XP which would've given the wrong drivers. Windows 2000 and XP are both based on variants of the NT 5 kernel whereas Windows Me/9x aren't based on NT at all. Some old drivers package both kinds together but these ones didn't.
 
-<p float="left"> <img src="https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_160700663.jpg" alt="We found the drivers!" width="33%" />
-<img src="https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_160706143.jpg" alt="Download Selected" width="33%" /> </p>
+<p float="left"> <img src="https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_160700663.jpg" alt="We found the drivers!" width="32%" />
+<img src="https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_160706143.jpg" alt="Download Selected" width="32%" /> </p>
 I selected just the two missing drivers. Many of these drivers are for different variants of the same model and won't even apply. If the drivers QuickInstall include work fine, there's no need to mess with it. Clicking 'Download Selected' triggered 2 separate downloads, so that's another reason not to select more than you need.
 
-<p float="left"> <img src="https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_160839976.jpg" alt="USB drive in Windows 9x" width="33%" />
-<img src="https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_160857006.jpg" alt="Copy to desktop." width="33%" />
-<img src="https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_160929694.jpg" alt="Eject" width="33%" /> </p>
+<p float="left"> <img src="https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_160839976.jpg" alt="USB drive in Windows 9x" width="32%" />
+<img src="https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_160857006.jpg" alt="Copy to desktop." width="32%" />
+<img src="https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_160929694.jpg" alt="Eject" width="32%" /> </p>
 I put them on a flash drive (Formatted as FAT32 with MBR partition table. Windows 9x needs patches to read NTFS or GPT). I copied them to the desktop. Again, watch out, because if you drag and drop a single exe file to the desktop in Windows 9x, it'll just make a shortcut to it. So if you need to, you'll need to copy and paste with CTRL+C then CTRL+V. If it's old enough to be putting Windows 98, it probably only has USB 1.1 (or even sometimes 1.0) if it has USB at all.
 
 # Installing the drivers
 
-<p float="left"> <img src="https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_161009320.jpg" alt="WinZip Self-Extractor" width="33%" />
-<img src="https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_161028610.jpg" alt="96 files(s) unzipped successfully" width="33%" />
-<img src="https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_161042399.jpg" alt="SETUP.HTML" width="33%" /> </p>
+<p float="left"> <img src="https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_161009320.jpg" alt="WinZip Self-Extractor" width="32%" />
+<img src="https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_161028610.jpg" alt="96 files(s) unzipped successfully" width="32%" />
+<img src="https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_161042399.jpg" alt="SETUP.HTML" width="32%" /> </p>
 I double clicked the first one, which turned out to be the audio drivers. Dell usually uses these WinZip Self-Extractor packages. Note that this one calls out Windows 98 as supported. I click 'OK' then 'Unzip'. After clicking 'OK' after it unzipped the files, it automatically opened an HTML page in Internet Explorer. Depending on the driver, you may need to open something manually. I clicked the 'Install Now' button on the page and like it instructed, selected 'Run this program from its current location' before clicking 'OK'. 
 
-<p float="left"> <img src="https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_161050181.jpg" alt="Unsigned driver" width="33%" />
-<img src="https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_161113370.jpg" alt="Upgrade Drivers" width="33%" /> </p>
+<p float="left"> <img src="https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_161050181.jpg" alt="Unsigned driver" width="32%" />
+<img src="https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_161113370.jpg" alt="Upgrade Drivers" width="32%" /> </p>
 Then it complained about it being unsigned. This will never be a production machine so it doesn't matter. I clicked 'Yes'. I clicked 'Next'. After running through the installer, I selected 'No' to not reboot Windows.
 
-<p float="left"> <img src="https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_161216518.jpg" alt="SETUP.HTML" width="33%" />
-<img src="https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_161240677.jpg" alt="ATI Driver" width="33%" />
-<img src="https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_161255039.jpg" alt="The driver being installed is older..." width="33%" /> </p>
+<p float="left"> <img src="https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_161216518.jpg" alt="SETUP.HTML" width="32%" />
+<img src="https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_161240677.jpg" alt="ATI Driver" width="32%" />
+<img src="https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_161255039.jpg" alt="The driver being installed is older..." width="32%" /> </p>
 Much the same for Dell's ATI graphics driver, except that this one complained about being older than the generic VBE driver. I clicked 'Yes' to install the ATI driver.
 
 <p float="left"> <img src="https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_161315854.jpg" alt="Setup Complete" width="50%" /> </p>
 This time, I let it restart.
 
-<p float="left"> <img src="https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_161357210.jpg" alt="New Hardware Found" width="33%" />
-<img src="https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_161407222.jpg" alt="Insert Disk" width="33%" />
-<img src="https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_165102046.jpg" alt="Copying Files..." width="33%" /> </p>
+<p float="left"> <img src="https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_161357210.jpg" alt="New Hardware Found" width="32%" />
+<img src="https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_161407222.jpg" alt="Insert Disk" width="32%" />
+<img src="https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_165102046.jpg" alt="Copying Files..." width="32%" /> </p>
 It complained about some file it couldn't find for the sound driver, but it was already giving me sound. I clicked 'Skip File' however many times and it completed.
 
-<p float="left"> <img src="https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_165404290.jpg" alt="1400 by 1050 pixels" width="33%" />
-<img src="https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_165432420.jpg" alt="Device Manager" width="33%" /> </p>
+<p float="left"> <img src="https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_165404290.jpg" alt="1400 by 1050 pixels" width="32%" />
+<img src="https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_165432420.jpg" alt="Device Manager" width="32%" /> </p>
 Once Windows got back to the desktop, I found that we're running at the incredibly strange but high resolution 1400x1050. I guess that's the 4:3 version of 1680x1050.
 
 # Checking Direct3D
 
-<p float="left"> <img src="https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_165506900.jpg" alt="Start>Run..." width="33%" />
-<img src="https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_165515996.jpg" alt="dxdiag" width="33%" /> </p>
+<p float="left"> <img src="https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_165506900.jpg" alt="Start>Run..." width="32%" />
+<img src="https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_165515996.jpg" alt="dxdiag" width="32%" /> </p>
 Click on Start>Run. Run 'dxdiag'
 
-<p float="left"> <img src="https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_165534784.jpg" alt="DirectX Diagnostic Tool" width="33%" />
-<img src="https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_165547621.jpg" alt="Display 1" width="33%" /> </p>
+<p float="left"> <img src="https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_165534784.jpg" alt="DirectX Diagnostic Tool" width="32%" />
+<img src="https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_165547621.jpg" alt="Display 1" width="32%" /> </p>
 We see that the drivers didn't install Direct3D support. Not that some of the lat 90s laptop have graphics chips without any 3D acceleration. This one does, though. 
 
-<p float="left"> <img src="https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_165620115.jpg" alt="Trying DirectX 9" width="33%" />
-<img src="https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_170242907.jpg" alt="It doesn't like it." width="33%" /> </p>
+<p float="left"> <img src="https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_165620115.jpg" alt="Trying DirectX 9" width="32%" />
+<img src="https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_170242907.jpg" alt="It doesn't like it." width="32%" /> </p>
 I tried installing DirectX 9 which was included in the extras. I'm skipping over all the steps because in the end it caused programs to crash. The preferred version of DirectX for Windows 98 is 8.1, which is what the QuickInstall have preinstalled on their '98SE Micro' iso image. I ended up downloading DirectX 8.1 from [https://www.majorgeeks.com/files/details/directx_legacy.html](https://www.majorgeeks.com/files/details/directx_legacy.html)
 
 Anyways, I got to reinstall Windows 98 and do all of that again. Truly, the Windows 9x experience.
 
-<p float="left"> <img src="https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_173714995.jpg" alt="directx81.exe WinZip Self-Extractor" width="33%" />
-<img src="https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_173749442.jpg" alt="DXSetup.exe" width="33%" /> </p>
+<p float="left"> <img src="https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_173714995.jpg" alt="directx81.exe WinZip Self-Extractor" width="32%" />
+<img src="https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_173749442.jpg" alt="DXSetup.exe" width="32%" /> </p>
 This time it didn't automatically open anything. I could've just made a folder on the desktop and deleted it later since it extracted to temp by default.
 
-<p float="left"> <img src="https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_173756925.jpg" alt="License agreement" width="33%" />
-<img src="https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_173801686.jpg" alt="Click Install" width="33%" />
-<img src="https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_173839962.jpg" alt="setup needs to restart your machine" width="33%" /> </p>
+<p float="left"> <img src="https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_173756925.jpg" alt="License agreement" width="32%" />
+<img src="https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_173801686.jpg" alt="Click Install" width="32%" />
+<img src="https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_173839962.jpg" alt="setup needs to restart your machine" width="32%" /> </p>
 Did the install. Clicked 'OK' to restart.
 
-<p float="left"> <img src="https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_174014288.jpg" alt="dxdiag" width="33%" />
-<img src="https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_174026027.jpg" alt="Spinning cube" width="33%" /> </p>
+<p float="left"> <img src="https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_174014288.jpg" alt="dxdiag" width="32%" />
+<img src="https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_174026027.jpg" alt="Spinning cube" width="32%" /> </p>
 This time dxdiag shows DirectX 8.1 and the cube test uses the Direct3D 8 logo instead.
 
 <p float="left"> <img src="https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_174349431.jpg" alt="HWiNFO and everything's finished." width="50%" /> </p>
