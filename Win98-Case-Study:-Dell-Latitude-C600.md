@@ -1,6 +1,6 @@
 So here we have a laptop from just before Windows XP. It has a Intel Pentium III which I usually pair with Windows 98 SE even though this particular one is meant to be a Windows 2000 business laptop. Also, technically, Windows 98 SE (Second Edition) is a different version to the original Windows 98 (sometimes called FE or First Edition).
 
-<img src="https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_182024111.jpg" alt="Thumbnail" width="33%" />
+<img src="https://github.com/CompProd/GWComputerRefurbGuide/blob/main/pics/Win98DellLatC600/PXL_20260424_182024111.jpg" alt="Thumbnail" width="33%" /> </p>
 Sold on shopgoodwill for $77 April 29, 2026. [https://shopgoodwill.com/item/262303838](https://shopgoodwill.com/item/262303838)
 
 The 2.5" IDE/ATA/PATA hard drive had failed. I replaced it with a larger 40GB one we already had tested and wiped. Alot of these have weird connectors that go on the actual pins. This one was keyed so it only went on correctly one way. Note that Windows 98 by default only supports drives up to 127GB.
