@@ -19,7 +19,6 @@ disorganized, non-exhaustive software list
 https://archive.org/details/en_windows_xp_professional_sp3_nov_2013_incl_sata_drivers_202111 (windows xp)
 - xp_activate32.exe https://github.com/Alex313031/xp_activate32 (replaces phone activation for windows xp if you want to activate a specific, valid key. It's a reverse engineering of the encryption algorithm so it only works with valid keys, and it activates the same as if it were done over the internet or phone officially, no hacks living on the PC)
 - https://archive.org/details/directx9-dec2006-redist (updateddirectx 9 for windows xp)
-- https://t.co/DbgsfJ1CnX (bob pony unofficial updated windows 7 64-bit iso january 2026)
 - legacyupdate.net (windows xp, vista, 7 updater)
 - sdio https://www.glenn.delahoy.com/snappy-driver-installer-origin/ (drivers for windows xp and up, mostly don't use for 10/11)
 - samfwtool https://samfw.com/blog/samfw-frp-tool-1-0-remove-samsung-frp-one-click (mostly for clearing factory reset protection on samsung phones. don't spend too much time on each device, it's a numbers game to find the few that'll work)
