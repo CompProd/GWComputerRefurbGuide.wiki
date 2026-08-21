@@ -17,8 +17,8 @@ nwipe_options="-m prng -r 1 --autonuke --noblank --autopoweroff"
 * --autonuke (automatically start)
 * --noblank (don't do an entire round of writing zeros to the drive)
 * --autopoweroff (automatically save pdf reports and shut down)
-shredos_config="ftp:192.168.1.123::ftpshred:MyPassword1!" (gets nwipe.conf from ftp server. this has company name, address, etc. that gets put into the pdf reports)
-shredos_output="ftp:192.168.1.123::ftpshred:MyPassword1!" (writes log files and pdf reports to ftp server)
+* shredos_config="ftp:192.168.1.123::ftpshred:MyPassword1!" (gets nwipe.conf from ftp server. this has company name, address, etc. that gets put into the pdf reports)
+* shredos_output="ftp:192.168.1.123::ftpshred:MyPassword1!" (writes log files and pdf reports to ftp server)
 
 
 if you add "/dev/loop0" inside the nwipe_options field (inside the existing quote marks, without its own) it'll instead create and wipe a tiny ramdisk that it'll wipe instead for testing purposes.
