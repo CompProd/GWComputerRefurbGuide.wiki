@@ -1,5 +1,9 @@
 Here's a rough draft for installing FOG Project 1.6 based on a trial run with test VMs and my experience with using FOG project 1.5.x at work
 
+The new update is significant because the new iPXE 2.0.0 has a secure boot compatible version signed by Microsoft, so we can at least get to the menu without disabling secure boot every time like we were doing before. It has a new menu entry to use mok manager to add fog project's certificate easily
+
+-
+
 Step 1. Install Debian 13
 
 Step 2. sudo apt install curl systemd-resolved dnsmasq
@@ -166,7 +170,7 @@ sudo nano /etc/dnsmasq.d/ltsp.conf
         dhcp-range=192.168.122.40,proxy
 
 
-restart to make sure dnsmasq has the updated settings
+restart to make sure dnsmasq has the updated settings (or restart dnsmasq only with "sudo systemctl restart dnsmasq")
 
 -
 
@@ -190,8 +194,11 @@ delete login
 add
 
     set username fog
-
     set password password
+
+It may not be necessary by the time you see this, but with the 1.6.0 beta, mok manager was missing from the web server portion but was in /tftpboot so I fixed it with
+
+    sudo cp /tftpboot/secureboot/mmx64.efi /var/www/fog/service/secureboot/mmx64.efi
 
 
 -
