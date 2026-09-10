@@ -10,4 +10,13 @@ When you log in, it'll pop up a message complaining "You do not have a valid sub
 
 To upload iso files, on the left bar expand "pve" to reveal "local (pve)" and "local-lvm (pve)"
 
-Click on local (pve). This is your server's main filesystem
+Click on "local (pve)". This is your server's main filesystem. There should be an section for ISO files and an option to upload.
+<img width="1093" height="717" alt="Screenshot_20260910_182129" src="https://github.com/user-attachments/assets/5c86e9ab-e615-4ee9-b002-2198b9d64189" />
+
+"local-lvm (pve)" is where the virtual machine's disk images live. They're in raw format, but the lvm volume is thin provisioned, meaning a 64GB virtual machine doesn't immediately take that much space, just what's actually written to the disk image.
+
+-
+
+Right click "pve" (your server) for options to create a new VM. For VMs that I use for cloning/imaging, I change the disk type to SATA.
+
+For Windows 10, I keep versions of Home & Pro for BIOS and for UEFI separately since it doesn't support booting the clone with the other. For Linux, I install Zorin and Linux Mint (both Ubuntu based) in OEM mode on a BIOS virtual machine. The resulting image supports both BIOS and UEFI. Windows 11 is UEFI only so I just keep a Home and a Pro version.
