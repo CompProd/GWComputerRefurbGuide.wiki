@@ -1,15 +1,25 @@
 Here's a rough draft for installing FOG Project 1.6 based on a trial run with test VMs and my experience with using FOG project 1.5.x at work
 
 Step 1. Install Debian 13
+
 Step 2. sudo apt install curl systemd-resolved dnsmasq
+
 Step 3. set up dns with systemd-resolved (dns broke when I did static IP before)
+
 Step 4. set up static IP
+
 Step 5. install FOG project
+
 Step 6. set up dnsmasq to offer the fog ipxe menu via proxy DHCP (adds PXE boot option to existing network without messing with the router)
+
 Step 7. configure some FOG settings
+
 Step 8. create image slot(s)
+
 Step 9. register host(s)
+
 Step 10. capture images
+
 Step 11. deploy images
 
 
