@@ -32,21 +32,21 @@ Step 11. deploy images
 
 -
 
-install debian 13
+install debian 13 (this is my preferred "utility" linux since it doesn't typically make breaking changes)
 
 I prefer text based installer but both are basically the same
 
-change hostname to debfog
+change hostname to debfog or whatever
 
-blank root password
+blank root password (disable root login, enable sudo)
 
-user debfog (not "fogproject")
+user debfog (or whatever, but not "fogproject" since fog project makes that user)
 
 central time
 
 software selection
 
-deselect "debian desktop environment", GNOME
+deselect "debian desktop environment" & GNOME
 
 select SSH server
 
