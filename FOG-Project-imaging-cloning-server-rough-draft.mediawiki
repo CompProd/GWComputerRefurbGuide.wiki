@@ -4,6 +4,8 @@ The new update is significant because the new iPXE 2.0.0 has a secure boot compa
 
 For troubleshooting, like if it can't find the network after selecting an image to deploy, it's important to keep in mind that the menu you get is running in the PXE environment and deploying and other things are running in FOG project's build of the Linux kernel. Usually, the solution to making it to the menu then losing network is using a Linux compatible USB ethernet adapter. You can either boot iPXE from a USB drive which should find the USB adapter, or if that's not working, plug in ethernet cables to both the built in and USB ethernet, then PXE boot from built in ethernet, and when you deploy it'll find the USB ethernet. It's stupid, but it works so it's not stupid?
 
+If fog project, shredos, and other linux can't see your HDD/SSD, look for settings to turn off RAID in the BIOS/UEFI. AHCI is the standard SATA operation mode.
+
 -
 
 Step 1. Install Debian 13
