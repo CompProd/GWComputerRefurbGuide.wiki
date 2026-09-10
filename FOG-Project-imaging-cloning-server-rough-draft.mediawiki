@@ -235,4 +235,6 @@ click capture button above the rows
 boot or reboot (virtual) machines to network, it should automatically start imaging
 
 
+-
 
+to cancel a capture or other task, go to the tasks section of the dashboard
