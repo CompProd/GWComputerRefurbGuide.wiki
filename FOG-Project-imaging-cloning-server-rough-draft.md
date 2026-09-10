@@ -45,10 +45,10 @@ sudo nano /etc/network/interfaces
 iface enp1s0 inet dhcp
 
 #then add
-`iface enp1s0 inet static
+iface enp1s0 inet static
         address 192.168.122.40
         netmask 255.255.255.0
-        gateway 192.168.122.1`
+        gateway 192.168.122.1
 
 #sudo reboot to make sure it's working
 #if you changed the ip address since installing fog project, also update the ip address in /tftpboot/default.ipxe and /opt/fog/.fogsettings then run /root/fogproject/bin/updatefog.sh
@@ -65,8 +65,7 @@ sudo apt install dnsmasq
 
 sudo nano /etc/dnsmasq.d/ltsp.conf
 
----------------
-`
+-
 # Don't function as a DNS server:
 port=0
 
@@ -106,7 +105,7 @@ pxe-service=BC_EFI, "Boot to FOG UEFI PXE-BC", snponly.efi
 
 dhcp-range=192.168.122.40,proxy
 `
----------------
+-
 
 #restart to make sure dnsmasq has the updated settings
 
