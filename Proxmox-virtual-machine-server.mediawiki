@@ -1,0 +1,13 @@
+I'm just using it as a single node server, no clusters or anything.
+
+During the install, when it asks you to make a password but no user account, it's setting up root.
+
+When it asks for email and hostname, you can just change .invalid to .com and it'll accept it.
+
+When you log in, it'll pop up a message complaining "You do not have a valid subscription for this server. Please visit www.proxmox.com to get a list of available options." I just ignore it. That just means you don't have access to the extended security update repositories or something.
+
+-
+
+To upload iso files, on the left bar expand "pve" to reveal "local (pve)" and "local-lvm (pve)"
+
+Click on local (pve). This is your server's main filesystem
