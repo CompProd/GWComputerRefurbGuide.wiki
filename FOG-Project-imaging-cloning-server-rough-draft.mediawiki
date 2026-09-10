@@ -8,6 +8,8 @@ If fog project, shredos, and other linux can't see your HDD/SSD, look for settin
 
 Anyways, our scope is a single node server on a local network in a computer refurb department that allows booting from the network and cloning an OS onto 90% of PCs. FOG Project has a bunch of other features that I don't even know what they're for. I just ignore them.
 
+We have ours as a virtual machine on our proxmox server. This has the advantage of imaging the virtual machines faster than over the network.
+
 -
 
 Step 1. Install Debian 13
