@@ -33,30 +33,31 @@ sudo apt upgrade
 sudo apt install curl
 
 
-##systemd dns
+systemd dns
 sudo apt install systemd-resolved
 sudo nano /etc/systemd/resolved.conf
 
 uncomment DNS= (optionally FallbackDNS and other fields)
 
 
-##static ip
+static ip
 sudo nano /etc/network/interfaces
 
-#comment out (replace enp1s0 with whatever your network interface name is
+comment out (replace enp1s0 with whatever your network interface name is
 iface enp1s0 inet dhcp
 
-#then add
+then add
         iface enp1s0 inet static
                 address 192.168.122.40
                 netmask 255.255.255.0
                 gateway 192.168.122.1
 
-#sudo reboot to make sure it's working
-#if you changed the ip address since installing fog project, also update the ip address in /tftpboot/default.ipxe and /opt/fog/.fogsettings then run /root/fogproject/bin/updatefog.sh
-#as of writing, it doesn't properly update the ip for the background
+sudo reboot to make sure it's working
+if you changed the ip address since installing fog project, also update the ip address in /tftpboot/default.ipxe and /opt/fog/.fogsettings then run /root/fogproject/bin/updatefog.sh
+as of writing, it doesn't properly update the ip for the background
 
-#install fog project
+
+install fog project
 
 https://docs.fogproject.org/en/latest/installation/ (for up to date instructions)
 
@@ -72,14 +73,14 @@ https://192.168.122.40/fog/management/
 default username and password is "fog" "password"
 
 
-##dnsmasq (proxy dhcp)
+dnsmasq (proxy dhcp)
 sudo apt install dnsmasq
 
 
-#copy the basic configuration from https://wiki.fogproject.org/wiki/index.php?title=ProxyDHCP_with_dnsmasq
-#replace <fog_server_IP> with your static IP
-#the options for .kpxe/.kkpxe/.efi files in /tftpboot
-#we've had issues where the menu doesn't have keyboard input when using ipxe.efi, I always replace it with snponly.efi which is the uefi equivalent of undionly.kpxe where it just uses built in drivers
+copy the basic configuration from https://wiki.fogproject.org/wiki/index.php?title=ProxyDHCP_with_dnsmasq
+replace <fog_server_IP> with your static IP
+the options for .kpxe/.kkpxe/.efi files in /tftpboot
+we've had issues where the menu doesn't have keyboard input when using ipxe.efi, I always replace it with snponly.efi which is the uefi equivalent of undionly.kpxe where it just uses built in drivers
 
 sudo nano /etc/dnsmasq.d/ltsp.conf
 
@@ -123,9 +124,9 @@ sudo nano /etc/dnsmasq.d/ltsp.conf
         dhcp-range=192.168.122.40,proxy
 
 
-#restart to make sure dnsmasq has the updated settings
+restart to make sure dnsmasq has the updated settings
 
-##adjust menu settings
+adjust menu settings
 192.168.122.40/fog/management
 FOG Configuration>iPXE Menu Configuration
 	FOG_PXE_MENU_TIMEOUT increase from 3 to 20 or 30 seconds
@@ -138,10 +139,10 @@ add
 set username fog
 set password password
 
--create images
+create images
 
 
--register hosts
+register hosts
 Perform Full Host Registration and Inventory
 make up a hostname
 ? to list images
