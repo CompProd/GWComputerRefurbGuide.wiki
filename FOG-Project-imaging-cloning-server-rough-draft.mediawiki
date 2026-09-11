@@ -163,7 +163,7 @@ sudo nano /etc/dnsmasq.d/ltsp.conf
         # Set the boot file name based on the matching tag from the vendor class (above)
         dhcp-boot=net:UEFI32,i386-efi/snponly.efi,,192.168.122.40
         dhcp-boot=net:UEFI,snponly.efi,,192.168.122.40
-        dhcp-boot=net:UEFI64,snponly.efi,,192.168.122.40
+        dhcp-boot=net:UEFI64,secureboot/snponly-shimx64.efi,,192.168.122.40
         
         # PXE menu.  The first part is the text displayed to the user.  The second is the timeout, in seconds.
         pxe-prompt="Booting FOG Client", 1
