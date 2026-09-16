@@ -61,7 +61,7 @@ more optional installs from flathub
 - gear lever (flathub)
 
 
-    flatpak install flathub org.gimp.GIMP org.videolan.VLC org.videolan.VLC.Plugin.makemkv org.videolan.VLC.Plugin.fdkaac org.videolan.VLC.Plugin.bdj org.videolan.VLC.Plugin.pause_click com.github.PintaProject.Pinta com.github.tchx84.Flatseal it.mijorus.gearlever org.luanti.luanti
+    flatpak install flathub org.gimp.GIMP org.videolan.VLC org.videolan.VLC.Plugin.makemkv org.videolan.VLC.Plugin.fdkaac org.videolan.VLC.Plugin.bdj org.videolan.VLC.Plugin.pause_click com.github.PintaProject.Pinta com.github.tchx84.Flatseal it.mijorus.gearlever
 
 
 
