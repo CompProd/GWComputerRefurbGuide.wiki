@@ -1,24 +1,19 @@
 If you want to do an OEM install in Zorin OS, do this :
 
-    When you start a Zorin OS live USB, you get prompted with "Zorin OS", "Zorin OS (safe graphics)", etc...
-    In this menu, you will need to press tab on any of the Zorin OS entry, and you will see a text box at the bottom of the screen.
-    In this text box, there will already be text. At the end of the text, add a space, and add this after the space :
+- When you start a Zorin OS live USB, you get prompted with "Zorin OS", "Zorin OS (safe graphics)", etc...
+- In this menu, you will need to press tab on any of the Zorin OS entry, and you will see a text box at the bottom of the screen.
+- In this text box, there will already be text. At the end of the text, add a space, and add this after the space :
 
-oem-config/enable=true ---
-
-
+    oem-config/enable=true ---
 
 
-oem
-zorin-linux
-Password
-Password
+It automatically sets the username for the temporary user as "oem". I use "Password" with a capital "P" as the password so I can put a text file on the desktop "BuyerReadMe.txt" (details below)
+
+Optionally, you can add some extra programs.
 
 install chrome with deb package from google.chrome.com which adds its own repository
-
-sudo apt -y install gnome-games hardinfo mesa-utils firefox 
-#?? zorin-os-restricted-extras libavcodec-extra libdvd-pkg
-sudo dpkg-reconfigure libdvd-pkg
+install extra programs
+    sudo apt -y install gnome-games hardinfo mesa-utils firefox
 
 
 google-chrome-stable
@@ -40,60 +35,59 @@ firefox
 	delete last hour of history
 bookmark https://www.mokangoodwill.org/shop-online
 
+more optional installs from flathub
 
-gimp (flathub)
-krita (flathub)
-vlc (flathub, all addons)
-pinta (flathub)
-flatseal (flathub)
-gear lever (flathub)
-windows app support (in zorin menu)? maybe not cuz it's big
+- gimp (flathub)
+- krita (flathub)
+- vlc (flathub, all addons)
+- pinta (flathub)
+- flatseal (flathub)
+- gear lever (flathub)
 
 
-flatpak install flathub org.gimp.GIMP org.videolan.VLC org.videolan.VLC.Plugin.makemkv org.videolan.VLC.Plugin.fdkaac org.videolan.VLC.Plugin.bdj org.videolan.VLC.Plugin.pause_click com.github.PintaProject.Pinta com.github.tchx84.Flatseal it.mijorus.gearlever org.luanti.luanti
+    flatpak install flathub org.gimp.GIMP org.videolan.VLC org.videolan.VLC.Plugin.makemkv org.videolan.VLC.Plugin.fdkaac org.videolan.VLC.Plugin.bdj org.videolan.VLC.Plugin.pause_click com.github.PintaProject.Pinta com.github.tchx84.Flatseal it.mijorus.gearlever org.luanti.luanti
 
 
 
 copy browser config folders to /etc/skel for new users
-sudo cp -r ~/.config/google-chrome/ /etc/skel/.config/google-chrome
-sudo cp -r ~/.config/mozilla /etc/skel/.config/mozilla
+    sudo cp -r ~/.config/google-chrome/ /etc/skel/.config/google-chrome
+    sudo cp -r ~/.config/mozilla /etc/skel/.config/mozilla
 
 
-####history -c
 
 make BuyerReadMe.txt on the desktop
 
-If you are reading this message, we made a mistake. We apologize, but it's an easy fix. Simply double click "Prepare for shipping to end user" on the desktop and, when prompted, type in the password "Password" with a capital P and no quote marks. After a little bit, it should pop up a window saying a script will be run on next boot. Simply reboot the computer. It should ask you questions to set up your new account.
+    If you are reading this message, we made a mistake. We apologize, but it's an easy fix. Simply double click "Prepare for shipping to end user" on the desktop and, when prompted, type in the password "Password" with a capital P and no quote marks. After a little bit, it should pop up a window saying a script will be run on next boot. Simply reboot the computer. It should ask you questions to set up your new account.
 
 
-make a script on the desktop cleanup.sh
+make a script on the desktop cleanup.sh (to keep your image slim, remove excess old flatpak and snap packages)
 
-#!/bin/bash
-#run with sudo
-#Close all snaps before running this!
-apt -y autoremove
-apt -y clean
-flatpak remove --unused
-set -eu
-snap list --all | awk '/disabled/{print $1, $3}' |
-	while read snapname revision; do
-		snap remove "$snapname" --revision="$revision"
-	done
-sh -c 'rm -rf /var/lib/snapd/cache/*'
-
-
+    #!/bin/bash
+    #run with sudo
+    #Close all snaps before running this!
+    apt -y autoremove
+    apt -y clean
+    flatpak remove --unused
+    set -eu
+    snap list --all | awk '/disabled/{print $1, $3}' |
+    	    while read snapname revision; do
+		    snap remove "$snapname" --revision="$revision"
+	    done
+    sh -c 'rm -rf /var/lib/snapd/cache/*'
 
 
 
-adjust swapfile size?
-sudo swapon --show
-sudo swapoff -a
-sudo rm /swapfile
-sudo fallocate -l 2GiB /swapfile
-sudo chmod 600 /swapfile
-sudo mkswap /swapfile
-sudo swapon /swapfile
 
-#only if /swapfile didn't already exist
-echo '/swapfile none swap sw 0 0' | sudo tee -a /etc/fstab
+
+adjust swapfile size (example shows how to change to 2GB for VM size)
+    sudo swapon --show
+    sudo swapoff -a
+    sudo rm /swapfile
+    sudo fallocate -l 2GiB /swapfile
+    sudo chmod 600 /swapfile
+    sudo mkswap /swapfile
+    sudo swapon /swapfile
+
+only if /swapfile didn't already exist
+    echo '/swapfile none swap sw 0 0' | sudo tee -a /etc/fstab
 
