@@ -1,7 +1,9 @@
 If you want to do an OEM install in Zorin OS, do this :
 
 - When you start a Zorin OS live USB, you get prompted with "Zorin OS", "Zorin OS (safe graphics)", etc...
+
 - In this menu, you will need to press tab on any of the Zorin OS entry, and you will see a text box at the bottom of the screen.
+
 - In this text box, there will already be text. At the end of the text, add a space, and add this after the space :
 
     oem-config/enable=true ---
@@ -12,6 +14,7 @@ It automatically sets the username for the temporary user as "oem". I use "Passw
 Optionally, you can add some extra programs.
 
 install chrome with deb package from google.chrome.com which adds its own repository
+
 install extra programs
     sudo apt -y install gnome-games hardinfo mesa-utils firefox
 
@@ -35,23 +38,32 @@ firefox
 	delete last hour of history
 bookmark https://www.mokangoodwill.org/shop-online
 
+
+copy browser config folders to /etc/skel for new users
+    sudo cp -r ~/.config/google-chrome/ /etc/skel/.config/google-chrome
+    sudo cp -r ~/.config/mozilla /etc/skel/.config/mozilla
+
+
+
+
 more optional installs from flathub
 
 - gimp (flathub)
+
 - krita (flathub)
+
 - vlc (flathub, all addons)
+
 - pinta (flathub)
+
 - flatseal (flathub)
+
 - gear lever (flathub)
 
 
     flatpak install flathub org.gimp.GIMP org.videolan.VLC org.videolan.VLC.Plugin.makemkv org.videolan.VLC.Plugin.fdkaac org.videolan.VLC.Plugin.bdj org.videolan.VLC.Plugin.pause_click com.github.PintaProject.Pinta com.github.tchx84.Flatseal it.mijorus.gearlever org.luanti.luanti
 
 
-
-copy browser config folders to /etc/skel for new users
-    sudo cp -r ~/.config/google-chrome/ /etc/skel/.config/google-chrome
-    sudo cp -r ~/.config/mozilla /etc/skel/.config/mozilla
 
 
 
