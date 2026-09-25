@@ -40,8 +40,10 @@ bookmark https://www.mokangoodwill.org/shop-online
 
 
 copy browser config folders to /etc/skel for new users
+    sudo mkdir /etc/skel/.config
     sudo cp -r ~/.config/google-chrome/ /etc/skel/.config/google-chrome
-    sudo cp -r ~/.config/mozilla /etc/skel/.config/mozilla
+    sudo cp -r ~/.config/mozilla /etc/skel/.config/mozilla #apt package
+    sudo mkdir /etc/skel/snap ; sudo cp -r ~/snap/firefox /etc/skel/snap/firefox #snap package
 
 
 
