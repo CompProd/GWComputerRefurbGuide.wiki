@@ -103,7 +103,9 @@ sudo reboot to make sure it's working
 
 if you changed the ip address since installing fog project, also update the ip address in /tftpboot/default.ipxe and /opt/fog/.fogsettings then run /root/fogproject/bin/updatefog.sh
 
-as of writing, it doesn't properly update the ip for the background
+Then you need to update Storage Node, TFTP Server, and Web Server ip addresses in the fog project web interface like is detailed here: https://docs.fogproject.org/en/stable/reference/change_fog_server_ip_address.html
+
+Also don't forget to update the dnsmasq ip address like is detailed below.
 
 -
 
